@@ -86,8 +86,11 @@
     '</div></header>';
   }
 
-  function sponsorCards(cls) {
-    return '<div class="sponsors ' + (cls || '') + '">' + list(C.sponsors).map(function (s) {
+  // projectOnly = true: only the project's funder (sponsors without
+  // "meetingOnly: true"), for the home page. Otherwise all sponsors (meeting page).
+  function sponsorCards(cls, projectOnly) {
+    var items = list(C.sponsors).filter(function (s) { return !projectOnly || !s.meetingOnly; });
+    return '<div class="sponsors ' + (cls || '') + '">' + items.map(function (s) {
       var inner = s.logo
         ? '<img src="' + url(s.logo) + '" alt="' + attr(s.name) + '" loading="lazy">'
         : '<span class="sponsor-word">' + s.name + '</span>';
@@ -185,7 +188,7 @@
     '</div></section>';
 
     h += '<section class="section alt"><div class="wrap">' +
-      '<div class="kicker">Support</div><h2>Sponsors</h2>' + sponsorCards() + '</div></section>';
+      '<div class="kicker">Support</div><h2>Funding</h2>' + sponsorCards('', true) + '</div></section>';
     return h;
   };
 

@@ -259,7 +259,9 @@ window.PARSE = {
   ],
 
   /* ---------------------------------------------------------------
-     SPONSORS — shown on the home page and on the meeting page.
+     SPONSORS — all are shown on the meeting page.
+     The home page shows only the project's funder (INAF): a sponsor
+     of the meeting only has  meetingOnly: true.
      logo: path of an image in assets/img/, or null for a text card.
      To add a logo: put the file in assets/img/ and write its name.
      --------------------------------------------------------------- */
@@ -267,7 +269,7 @@ window.PARSE = {
     { name: "Comune di Riva del Garda",
       note: "Municipality of Riva del Garda",
       url: "https://www.comune.rivadelgarda.tn.it/",
-      logo: null },
+      logo: null, meetingOnly: true },
     { name: "INAF — Astrofisica di Frontiera 2025",
       note: "Excellence Track · PARSE",
       url: "https://www.inaf.it/",
