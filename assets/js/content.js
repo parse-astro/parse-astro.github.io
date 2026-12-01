@@ -130,7 +130,7 @@ window.PARSE = {
      WORK PACKAGES PAGE
      "lead" must match the "name" and "surname" of a person in team.
      --------------------------------------------------------------- */
-  /*workPackages: [
+  workPackages: [
     {
       id: 1, short: "WP1", title: "High-redshift studies", lead: "Matteo Messa",
       summary: "From data to high-z science: identifying gravitationally bound star clusters and extremely metal-poor systems in thousands of lensed sources.",
