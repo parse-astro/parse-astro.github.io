@@ -166,13 +166,15 @@
         }).join('') + '</div>' +
     '</div></section>';
 
-    h += '<section class="section alt"><div class="wrap">' +
-      '<div class="kicker">Organisation</div><h2>Three interconnected work packages</h2>' +
-      '<div class="wp-cards">' + list(C.workPackages).map(function (w) {
-        return '<a class="wp-card ' + wpClass(w.id) + '" href="' + url('work-packages.html#wp' + w.id) + '">' +
-          '<span class="wp-num">' + w.short + '</span><h3>' + w.title + '</h3>' +
-          '<p>' + w.summary + '</p><span class="wp-lead">Lead: ' + w.lead + '</span></a>';
-      }).join('') + '</div></div></section>';
+    // "Three interconnected work packages" section: hidden from the home page
+    // (December 2026). Remove the // at the start of the 7 lines below to show it again.
+    // h += '<section class="section alt"><div class="wrap">' +
+    //   '<div class="kicker">Organisation</div><h2>Three interconnected work packages</h2>' +
+    //   '<div class="wp-cards">' + list(C.workPackages).map(function (w) {
+    //     return '<a class="wp-card ' + wpClass(w.id) + '" href="' + url('work-packages.html#wp' + w.id) + '">' +
+    //       '<span class="wp-num">' + w.short + '</span><h3>' + w.title + '</h3>' +
+    //       '<p>' + w.summary + '</p><span class="wp-lead">Lead: ' + w.lead + '</span></a>';
+    //   }).join('') + '</div></div></section>';
 
     h += '<section class="section"><div class="wrap">' +
       '<a class="meeting-banner" href="' + url('meeting/index.html') + '">' + lakeSVG('banner') +
