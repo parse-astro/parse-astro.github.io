@@ -56,7 +56,7 @@ window.PARSE = {
   highlights: [
     { value: "&lt;30 pc", label: "star-cluster scales resolved in lensed galaxies" },
     { value: "&gt;10,000", label: "lensed clumps at 1 &lt; z &lt; 15+, hundreds of them at &lt;30 pc" },
-    { value: "3", label: "Large s with PARSE as Co-I: JWST VENUS, VLT/X-Shooter, JWST/NIRSpec on Abell 2744" },
+    { value: "3", label: "Large Programmes with PARSE as Co-I: JWST VENUS, VLT/X-Shooter, JWST/NIRSpec on Abell 2744" },
     { value: "≳30", label: "PARSE-led refereed papers expected, plus ≳100 co-authored" }
   ],
 
@@ -201,8 +201,11 @@ window.PARSE = {
   teamIntro: "researchers from INAF institutes and universities in Italy, Germany and Spain, combining expertise on the early Universe, gravitational lensing and simulations.",
 
   team: [
+    /*{ name: "Eros", surname: "Vanzella", affiliation: "INAF – OAS Bologna", role: "PI", wps: [1, 2, 3], lead: null,
+     activity: "Coordination of the activities among the work packages, scientific publications and PARSE-related JWST/VLT proposals; simulations of extreme adaptive optics via forward modelling." },
+    */
     { name: "Eros", surname: "Vanzella", affiliation: "INAF – OAS Bologna", role: "PI", wps: [1, 2, 3], lead: null,
-      activity: "Coordination of the activities among the work packages, scientific publications and PARSE-related JWST/VLT proposals; simulations of extreme adaptive optics via forward modelling." },
+     activity: "Coordination of the activities among the work packages, scientific publications and PARSE-related JWST/VLT proposals; simulations of extreme adaptive optics via forward modelling." },
     { name: "Anita", surname: "Zanella", affiliation: "INAF – OAS Bologna", role: "CoI", wps: [1, 3], lead: 3,
       activity: "Lead of WP3. Development of mock observations for future facilities." },
     { name: "Matteo", surname: "Messa", affiliation: "INAF – OAS Bologna", role: "CoI", wps: [1], lead: 1,
