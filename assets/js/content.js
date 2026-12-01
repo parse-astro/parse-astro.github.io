@@ -56,7 +56,7 @@ window.PARSE = {
   highlights: [
     { value: "&lt;30 pc", label: "star-cluster scales resolved in lensed galaxies" },
     { value: "&gt;10,000", label: "lensed clumps at 1 &lt; z &lt; 15+, hundreds of them at &lt;30 pc" },
-    { value: "3", label: "Large Programmes with PARSE as Co-I: JWST VENUS, VLT/X-Shooter, JWST/NIRSpec on Abell 2744" },
+    { value: "3", label: "Large s with PARSE as Co-I: JWST VENUS, VLT/X-Shooter, JWST/NIRSpec on Abell 2744" },
     { value: "≳30", label: "PARSE-led refereed papers expected, plus ≳100 co-authored" }
   ],
 
@@ -353,7 +353,7 @@ window.PARSE = {
     downloads: [],
 
     contacts: [
-      { role: "Scientific coordinator (PI)", name: "Eros Vanzella", email: "eros.vanzella @ inaf.it" }
+      { role: "SOC", name: "Eros Vanzella, Marco Lombardi, Anita Zanella, Matteo Messa, Pietro Bergamini", email: "eros.vanzella @ inaf.it" }
     ]
   }
 };
