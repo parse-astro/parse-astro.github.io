@@ -348,8 +348,41 @@ window.PARSE = {
         text: "The social dinner of the meeting. Restaurant and date to be announced." }
     ],
 
-    // Participants: the whole PARSE team (from "team" above) is listed
-    // automatically. Add here the external participants and guests.
+    // PARTICIPANTS — PARSE members who attend the meeting.
+    // One name per line, written exactly as in "team" above (the affiliation
+    // is taken from there). If someone cannot attend, put // at the start of
+    // the line: the name disappears from the meeting page (not from Team).
+    participants: [
+      "Eros Vanzella",
+      "Anita Zanella",
+      "Matteo Messa",
+      "Pietro Bergamini",
+      "Claudio Grillo",
+      "Marco Lombardi",
+      "Marco Castellano",
+      "Maurizio D’Addona",
+      "Giulia Despali",
+      "Andrea Bolamperti",
+      "Carlo Giocoli",
+      "Massimo Meneghetti",
+      "Piero Rosati",
+      "Francesco Calura",
+      "Irene Mini",
+      "Lorenzo Bazzanini",
+      "Ana Acebron",
+      "Cristiana Spingola",
+      "Giuseppe Angora",
+      "Nicola Bianchetti",
+      "Crescenzo Tortora",
+      "Enrico Maraboli",
+      "Xincheng Zhu",
+      "Raffaele Pascale",
+      "Amata Mercurio",
+      "Michele Fogliardi",
+    ],
+
+    // EXTERNAL COLLABORATORS — invited people who are not in the PARSE team.
+    // One block per person: copy the example line, remove the // and fill it.
     guests: [
       // { name: "Name Surname", affiliation: "Institute" },
     ],

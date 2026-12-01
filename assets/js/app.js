@@ -362,14 +362,31 @@
     }).join('') + '</div>');
 
     // Participants
-    var team = list(C.team), guests = list(M.guests);
+    // PARSE members attending: the "participants" list in content.js (names as
+    // in "team"; the affiliation comes from there). Without that list, the
+    // whole team is shown. External collaborators come from "guests".
+    var members = Array.isArray(M.participants)
+      ? M.participants.map(function (n) {
+          var p = personByName(n);
+          return { name: n, affiliation: p ? p.affiliation : '' };
+        })
+      : list(C.team).map(function (p) { return { name: fullName(p), affiliation: p.affiliation }; });
+    var guests = list(M.guests);
+    function plist(a, cls) {
+      return '<ul class="plist">' + a.map(function (g) {
+        return '<li' + (cls ? ' class="' + cls + '"' : '') + '><strong>' + g.name + '</strong><span>' + (g.affiliation || '') + '</span></li>';
+      }).join('') + '</ul>';
+    }
+    function n(k, one, many) { return k + ' ' + (k === 1 ? one : many); }
+    var total = members.length + guests.length;
     h += msection('participants', 'Participants',
-      '<p class="muted">' + (team.length + guests.length) + ' people: the PARSE team' + (guests.length ? ' and ' + guests.length + (guests.length === 1 ? ' guest' : ' guests') : '') + '.</p>' +
-      '<ul class="plist">' + team.map(function (p) {
-        return '<li><strong>' + fullName(p) + '</strong><span>' + p.affiliation + '</span></li>';
-      }).join('') + guests.map(function (g) {
-        return '<li class="guest"><strong>' + g.name + '</strong><span>' + (g.affiliation || '') + '</span></li>';
-      }).join('') + '</ul>');
+      (total === 0
+        ? '<p class="muted">The list of participants will be published here.</p>'
+        : '<p class="muted">' + n(total, 'participant', 'participants') + ': ' +
+            n(members.length, 'PARSE member', 'PARSE members') +
+            (guests.length ? ' and ' + n(guests.length, 'external collaborator', 'external collaborators') : '') + '.</p>' +
+          plist(members) +
+          (guests.length ? '<h3 class="sp-title">External collaborators</h3>' + plist(guests, 'guest') : '')));
 
     // Downloads
     var D = list(M.downloads);
