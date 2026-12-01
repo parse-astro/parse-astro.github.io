@@ -332,7 +332,7 @@ window.PARSE = {
       { title: "By car",
         text: "Take the A22 Brennero motorway and exit at Rovereto Sud – Lago di Garda Nord. Parking in the centre of Riva is difficult in summer: the free <a href=\"https://www.gardatrentino.it/en/plan-your-trip/local-mobility/rivetta\">Rivetta</a> shuttle connects the car parks outside town with the centre." },
       { title: "Garda Guest Card",
-        text: "Guests of the hotels of the area can obtain the <a href=\"https://www.gardatrentino.it/en/plan-your-trip/garda-guest-card\">Garda Guest Card</a>, with free public transport in Trentino and discounts on many local attractions." }
+        text: " of the hotels of the area can obtain the <a href=\"https://www.gardatrentino.it/en/plan-your-trip/garda-guest-card\">Garda Guest Card</a>, with free public transport in Trentino and discounts on many local attractions." }
     ],
 
     accommodation: {
@@ -387,7 +387,6 @@ window.PARSE = {
       // { name: "Name Surname", affiliation: "Institute" },
       { name: "L. S.", affiliation: "INAF - OAS, Bologna" },
       { name: "G. T.", affiliation: "Max-Planck-Institut für Extraterrestrische Physik (MPE)" },
-    ],
     ],
 
     // Slides and material, after the meeting. Example: { title: "Slides — WP1 status", url: "https://..." }
