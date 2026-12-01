@@ -252,7 +252,7 @@ window.PARSE = {
     { name: "Amata", surname: "Mercurio", affiliation: "University of Salerno", role: "CoI", wps: [1], lead: null,
       activity: "Spectro-photometric analysis and catalogue homogenisation." },
     { name: "Michele", surname: "Fogliardi", affiliation: "University of Ferrara", role: "CoI", wps: [2, 3], lead: null,
-      activity: "Contributions to WP2 and ." }
+      activity: "Contributions to WP2 and WP3." }
   ],
 
   /* ---------------------------------------------------------------
