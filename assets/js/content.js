@@ -156,7 +156,7 @@ window.PARSE = {
       ]
     },
     {
-      id: 3, short: "WP3", title: "Simulations", lead: "Anita Zanella",
+      id: 3, short: "WP3", title: "Adaptive Optics (ELT, VLT), Simulations", lead: "Anita Zanella",
       summary: "Interpreting the observations with sub-pc cosmological zoom-in simulations, and producing realistic lensed mock observations for MORFEO–MICADO, HARMONI and VLT/MAVIS.",
       years: [
         { label: "Year 2",
@@ -252,7 +252,7 @@ window.PARSE = {
     { name: "Amata", surname: "Mercurio", affiliation: "University of Salerno", role: "CoI", wps: [1], lead: null,
       activity: "Spectro-photometric analysis and catalogue homogenisation." },
     { name: "Michele", surname: "Fogliardi", affiliation: "University of Ferrara", role: "CoI", wps: [2, 3], lead: null,
-      activity: "Contributions to WP2 and WP3." }
+      activity: "Contributions to WP2 and ." }
   ],
 
   /* ---------------------------------------------------------------
