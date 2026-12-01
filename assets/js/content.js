@@ -284,7 +284,7 @@ window.PARSE = {
     endDate: "2027-06-24",
 
     intro: [
-      "The first in-person meeting of the PARSE collaboration, bringing together the members of the three work packages (high-redshift studies, lens models, simulations) on the northern shore of Lake Garda.",
+      "The first in-person meeting of the PARSE collaboration, bringing together the members of the three work packages (high-redshift studies, lens models, simulations/ AO-future facilities) including external collaborators, on the northern shore of Lake Garda.",
       "This page is the reference for the participants: programme, logistics and social activities will be updated here as they are defined."
     ],
 
@@ -335,7 +335,7 @@ window.PARSE = {
       hotels: []   // Example: { name: "Hotel ...", url: "https://...", note: "breakfast included" }
     },
 
-    // Social activities. status: "tba" (to be announced) or "confirmed".
+    // ial activities. status: "tba" (to be announced) or "confirmed".
     social: [
       { title: "Excursion", when: null, where: null, status: "tba",
         text: "An excursion in the Garda Trentino area. Details to be announced." },
