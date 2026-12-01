@@ -64,7 +64,9 @@
   var NAV = [
     { id: 'home',     href: 'index.html',          label: 'Home' },
     { id: 'science',  href: 'science.html',        label: 'Science' },
-    { id: 'workplan', href: 'work-packages.html',  label: 'Work packages' },
+    // Hidden from the menu (December 2026); the page itself still exists.
+    // Remove the // at the start of the next line to show it again.
+    // { id: 'workplan', href: 'work-packages.html',  label: 'Work packages' },
     { id: 'team',     href: 'team.html',           label: 'Team' },
     { id: 'meeting',  href: 'meeting/index.html',  label: 'Team Meeting 2027', cta: true }
   ];
@@ -251,22 +253,27 @@
     var team = list(C.team);
     var h = pageHead('People', 'The PARSE team',
       team.length + ' ' + (C.teamIntro || 'researchers.'));
+    // Simple list: name and affiliation only (December 2026).
+    // The work-package filters, the "Lead WPx" badges, the activity text and the
+    // WP chips are switched off below; remove the // to bring them back.
     h += '<section class="section"><div class="wrap">' +
-      '<div class="filters" role="group" aria-label="Filter by work package">' +
-        '<button class="filter active" data-wp="all">All</button>' +
-        list(C.workPackages).map(function (w) {
-          return '<button class="filter ' + wpClass(w.id) + '" data-wp="' + w.id + '">' + w.short + ' · ' + w.title + '</button>';
-        }).join('') +
-      '</div><div class="people">' + team.map(function (p) {
+      // '<div class="filters" role="group" aria-label="Filter by work package">' +
+      //   '<button class="filter active" data-wp="all">All</button>' +
+      //   list(C.workPackages).map(function (w) {
+      //     return '<button class="filter ' + wpClass(w.id) + '" data-wp="' + w.id + '">' + w.short + ' · ' + w.title + '</button>';
+      //   }).join('') +
+      // '</div>' +
+      '<div class="people">' + team.map(function (p) {
         var badges = '';
         if (p.role === 'PI') badges += '<span class="badge pi">Principal Investigator</span>';
-        if (p.lead) badges += '<span class="badge lead ' + wpClass(p.lead) + '">Lead WP' + p.lead + '</span>';
+        // if (p.lead) badges += '<span class="badge lead ' + wpClass(p.lead) + '">Lead WP' + p.lead + '</span>';
         return '<article class="person" data-wps="' + list(p.wps).join(' ') + '">' +
           '<div class="person-top"><span class="avatar" aria-hidden="true">' + p.name.charAt(0) + p.surname.charAt(0) + '</span>' +
           '<div><h3>' + fullName(p) + '</h3><p class="aff">' + p.affiliation + '</p></div></div>' +
           (badges ? '<div class="badges">' + badges + '</div>' : '') +
-          '<p class="activity">' + (p.activity || '') + '</p>' +
-          '<div class="chips">' + wpChips(p) + '</div></article>';
+          // '<p class="activity">' + (p.activity || '') + '</p>' +
+          // '<div class="chips">' + wpChips(p) + '</div>' +
+          '</article>';
       }).join('') + '</div></div></section>';
     return h;
   };
