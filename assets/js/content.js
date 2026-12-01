@@ -204,7 +204,7 @@ window.PARSE = {
     /*{ name: "Eros", surname: "Vanzella", affiliation: "INAF – OAS Bologna", role: "PI", wps: [1, 2, 3], lead: null,
      activity: "Coordination of the activities among the work packages, scientific publications and PARSE-related JWST/VLT proposals; simulations of extreme adaptive optics via forward modelling." },
     */
-    { name: "Eros", surname: "Vanzella", affiliation: "INAF – OAS Bologna", role: "PI", wps: [1, 2, 3], lead: null,
+    { name: "Eros", surname: "Vanzella", affiliation: "INAF – OAS Bologna", role: "PI", lead: null,
      activity: "Coordination of the activities among the work packages, scientific publications and PARSE-related JWST/VLT proposals; simulations of extreme adaptive optics via forward modelling." },
     { name: "Anita", surname: "Zanella", affiliation: "INAF – OAS Bologna", role: "CoI", wps: [1, 3], lead: 3,
       activity: "Lead of WP3. Development of mock observations for future facilities." },
