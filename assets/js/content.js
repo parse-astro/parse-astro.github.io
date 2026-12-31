@@ -317,9 +317,10 @@ window.PARSE = {
 
     // Venue: write name, address and a web link when decided.
     venue: {
-      name: null,
-      address: null,
-      url: null,
+      //name: null,
+      name: Palazzo Martini,
+      address: Via Maffei 18, 38066 Riva del Garda, Italy,
+      url: https://www.gardatrentino.it/it/info/palazzo-martini_56319,
       text: "The venue in Riva del Garda will be announced here."
     },
 
