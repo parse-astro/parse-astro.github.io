@@ -340,8 +340,8 @@
           return '<div class="travel-item"><h3>' + t.title + '</h3><p>' + fixLinks(t.text) + '</p></div>';
         }).join('') + '</div></div>' +
       '<div class="map"><iframe title="Map of Riva del Garda" loading="lazy" ' +
-        'src="https://www.openstreetmap.org/export/embed.html?bbox=10.80%2C45.865%2C10.88%2C45.905&amp;layer=mapnik&amp;marker=45.8858%2C10.8413"></iframe>' +
-        '<a class="map-link" href="https://www.openstreetmap.org/?mlat=45.8858&amp;mlon=10.8413#map=14/45.8858/10.8413" target="_blank" rel="noopener">Open a larger map</a></div></div>');
+        'src="https://www.openstreetmap.org/export/embed.html?bbox=10.80%2C45.865%2C10.88%2C45.905&amp;layer=mapnik&amp;marker=45.88522%2C10.84013"></iframe>' +
+        '<a class="map-link" href="https://www.openstreetmap.org/?mlat=45.88522&amp;mlon=10.84013#map=17/45.88522/10.84013" target="_blank" rel="noopener">Open a larger map</a></div></div>');
 
     // Accommodation
     var A = M.accommodation || {};
