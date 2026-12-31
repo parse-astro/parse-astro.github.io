@@ -95,7 +95,7 @@ window.PARSE = {
       questions: [],
       figures: [
         { src: "assets/img/fig1-cosmic-history.jpg",
-          caption: "Cosmic history and the rapid growth of star-cluster detections from cosmic noon to the reionization epoch, all based on strong gravitational lensing. On the right, two local starburst galaxies with star clusters (ESO 338 and ESO 185)." }
+          caption: "Cosmic history and the rapid growth of star-cluster detections from cosmic noon to the reionization epoch, all based on strong gravitational lensing. On the right, two local starburst galaxies with star clusters (ESO 338 and ESO 185) [Figure adapted from Adamo et al. 2025, NatAs...9.1134A]" }
       ]
     },
     {
