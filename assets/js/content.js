@@ -385,8 +385,9 @@ window.PARSE = {
     // One block per person: copy the example line, remove the // and fill it.
     guests: [
       // { name: "Name Surname", affiliation: "Institute" },
-      { name: "L. S.", affiliation: "INAF - OAS, Bologna" },
-      { name: "G. T.", affiliation: "Max-Planck-Institut für Extraterrestrische Physik (MPE)" },
+      { name: "Letizia Scaloni", affiliation: "INAF - OAS, Bologna" },
+      { name: "Giulia Tozzi", affiliation: "Max-Planck-Institut für Extraterrestrische Physik (MPE)" },
+      { name: "Stefan S.", affiliation: "Max-Planck-Institut für Extraterrestrische Physik (MPE)" },
     ],
 
     // Slides and material, after the meeting. Example: { title: "Slides — WP1 status", url: "https://..." }
