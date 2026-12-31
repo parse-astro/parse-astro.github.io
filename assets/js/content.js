@@ -389,8 +389,8 @@ window.PARSE = {
       { name: "Giulia Tozzi", affiliation: "Max-Planck-Institut für Extraterrestrische Physik (MPE)" },
       { name: "Stefan Schuldt", affiliation: "Finnish Centre for Astronomy with ESO (FINCA) at the University of Turku in Finland" },
       { name: "Giorgia di Rosa", affiliation: "Ferrara University" },
-      { name: "Paola Santini", affiliation: "INAF - OAR" },
-      { name: "Mahsa Kohandel", affiliation: "INAF - OAS" },
+      { name: "Paola Santini", affiliation: "INAF - OAR, Rome" },
+      { name: "Mahsa Kohandel", affiliation: "INAF - OAS, Bologna" },
       { name: "Lorenzo Parente", affiliation: "Bologna University (TBC)" },
     ],
 
